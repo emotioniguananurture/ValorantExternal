@@ -1,0 +1,2 @@
+# ValorantExternal
+Download: soon
